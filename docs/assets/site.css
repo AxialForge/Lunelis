@@ -1,0 +1,149 @@
+/* Lunelis website (AxialForge house style, from the Huddle site). System fonts only, no outside requests. Light and dark follow the visitor's system. */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#121316);
+  --card:light-dark(#f5f6f8,#1b1d21);
+  --ink:light-dark(#121316,#eceef2);
+  --mute:light-dark(#555b66,#a3a9b4);
+  --line:light-dark(#e2e4e9,#2a2d33);
+  --acc:#5a4bb8;
+  --acc-ink:light-dark(#4a3ca3,#b3a8ff);
+  --warn-bg:light-dark(#fff6e5,#2b2312);
+  --warn-line:light-dark(#f3c46b,#7a5a18);
+  --good:light-dark(#1f8a3b,#4cd471);
+  --bad:light-dark(#c4332b,#ff6b61);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0 0 .45em}
+h1{font-size:clamp(36px,6vw,60px)}
+h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font-size:19px;margin-top:1.2em}
+p{margin:.4em 0 .9em;max-width:70ch}
+a{color:var(--acc-ink)}
+code{font:14px ui-monospace,"Cascadia Code",Consolas,"SF Mono",Menlo,monospace;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+img{max-width:100%;height:auto;display:block}
+.in{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(40px,6vw,80px) 0}
+.alt{background:var(--card)}
+.lede{font-size:clamp(17px,2vw,20px);color:var(--mute);max-width:62ch}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:18px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;font-size:17px;color:var(--ink);text-decoration:none}
+.brand img{width:28px;height:28px}
+.top nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.top nav a{color:var(--ink);text-decoration:none;font-size:14px;padding:6px 10px;border-radius:8px}
+.top nav a:hover,.top nav a[aria-current]{background:var(--card);color:var(--acc-ink)}
+@media (max-width:760px){
+  .top nav a.opt{display:none}
+  .top .in{gap:10px}
+  .top nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0}
+  .top nav a{padding:6px 8px;white-space:nowrap;flex-shrink:0}
+  .brand{flex-shrink:0}
+  .brand img{flex-shrink:0}
+}
+
+/* hero */
+.hero{background:linear-gradient(170deg,#0b0a2a 0%,#24206b 40%,#5a4bb8 85%,#d9a85a 100%);color:#fff;position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
+.hero h1{color:#fff}
+.hero .lede{color:rgba(255,255,255,.88)}
+.hero .appicon{width:96px;height:96px;margin-bottom:18px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35))}
+.hero .shot{border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+@media (max-width:860px){.hero .in{grid-template-columns:1fr}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:22px 0 10px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;text-decoration:none;border-radius:12px;padding:12px 20px;border:1px solid transparent}
+.btn.pri{background:#fff;color:#24206b}
+.btn.pri:hover{background:#e8eeff}
+main .btn.pri{background:var(--acc);color:#fff}
+main .btn.pri:hover{filter:brightness(1.1)}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.btn.line{color:var(--ink);border-color:var(--line);background:var(--bg)}
+.btn.line:hover{border-color:var(--acc);color:var(--acc-ink)}
+.meta{font-size:14px;color:rgba(255,255,255,.82)}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+main a:focus-visible{outline-color:var(--acc)}
+
+/* notices */
+.note{border:1px solid var(--warn-line);background:var(--warn-bg);border-radius:12px;padding:14px 18px;margin:18px 0}
+.note>strong{display:block;margin-bottom:2px}
+.note p{margin:.2em 0}
+.note.good{border-color:light-dark(#9fd8ae,#2f6b3f);background:light-dark(#eefaf1,#13241a)}
+
+/* grids and cards */
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:860px){.g2,.g3{grid-template-columns:1fr}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.alt .card{background:var(--bg)}
+.card h3{margin-top:0}
+.card .shot{border-radius:10px;border:1px solid var(--line);margin:4px 0 12px}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center;margin:48px 0}
+.feature.flip{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.feature.flip .text{order:2}
+.feature .shot{border-radius:12px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.12)}
+@media (max-width:860px){.feature,.feature.flip{grid-template-columns:1fr}.feature.flip .text{order:0}}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--acc-ink);margin-bottom:6px}
+
+/* tables */
+.tbl{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 4px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.tbl th{font-size:13px;color:var(--mute);font-weight:600}
+.tbl td:first-child{font-weight:600}
+.scroll{overflow-x:auto}
+.yes{color:var(--good);font-weight:600}
+.no{color:var(--bad);font-weight:600}
+
+/* steps */
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 14px 44px}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font-weight:650;font-size:15px;display:grid;place-items:center}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:12px 0}
+details summary{cursor:pointer;font-weight:600;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"+";display:inline-block;width:22px;color:var(--acc-ink);font-weight:700}
+details[open] summary::before{content:"–"}
+details p,details ul{margin-left:22px}
+
+/* releases */
+.rel{border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:20px 0;background:var(--bg)}
+.rel header{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:6px}
+.rel h2{margin:0;font-size:26px}
+.pill{font-size:12px;font-weight:650;border-radius:99px;padding:3px 10px;background:var(--acc);color:#fff}
+.pill.old{background:var(--card);color:var(--mute);border:1px solid var(--line)}
+.rel ul{padding-left:20px}
+.rel li{margin:4px 0}
+
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14px;color:var(--mute)}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer a{color:var(--mute)}
+footer .r{margin-left:auto}
+
+/* additions */
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;overflow-x:auto;font:14px/1.5 ui-monospace,"Cascadia Code",Consolas,monospace;margin:12px 0}
+pre code{background:none;border:0;padding:0;overflow-wrap:normal}
+.alt pre{background:var(--bg)}
+.gallery{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px}
+.gallery figure{margin:0}
+.gallery img{border-radius:10px;border:1px solid var(--line)}
+.gallery figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+@media (max-width:860px){.gallery{grid-template-columns:1fr}}
+
+.hero .shot.phone{max-width:300px;justify-self:center;border-radius:28px}
+.feature .shot.phone,.feature img.phone{max-width:300px;justify-self:center}
+.gallery.phones{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:860px){.gallery.phones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ul.cols{columns:3 180px;padding-left:20px}
+.rel table{margin-top:8px}
+.hero .heroicon{width:min(340px,70%);justify-self:center;filter:drop-shadow(0 24px 48px rgba(0,0,0,.45))}
+.rel p,.rel li{overflow-wrap:anywhere}
+.rel blockquote{margin:12px 0;padding:4px 16px;border-left:3px solid var(--line);color:var(--mute)}

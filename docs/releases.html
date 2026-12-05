@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lunelis releases and versions</title>
+<meta name="description" content="Every version of Lunelis, what changed, and which file to download.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="assets/site.css?v=0.58.1">
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="./"><img src="images/icon.png" alt="">Lunelis</a>
+    <nav aria-label="Site">
+      <a href="./#features">Features</a>
+      <a href="./#how" class="opt">How it works</a>
+      <a href="./#install">Install</a>
+      <a href="releases.html" aria-current="page">Releases</a>
+      <a href="https://github.com/AxialForge/Lunelis">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="band">
+  <div class="in">
+    <span class="tag">Releases</span>
+    <h1>Versions of Lunelis</h1>
+    <p class="lede">What changed in each version, and which file to download.</p>
+    <div class="cta">
+      <a class="btn pri" href="https://github.com/AxialForge/Lunelis/releases/latest">Download the latest (0.58.1)</a>
+      <a class="btn line" href="https://github.com/AxialForge/Lunelis/releases">All files on GitHub</a>
+    </div>
+
+    <article class="rel" id="v0.58.1">
+      <header>
+        <h2>Lunelis 0.58.1</h2>
+        <span class="pill">Latest</span>
+        <span class="mute small">17 October 2026</span>
+      </header>
+      <h3>Changed</h3>
+<ul>
+<li><strong>Releasing the originals is quick.</strong> When the Lunelis folder is on
+  another drive (the migration's target, a NAS), each original used to be
+  copied across the network into its Trash - hours for a big source. The
+  originals now go to a "_Lunelis Quarantine" folder on their own drive, a
+  rename. Nothing is deleted; the Quarantine page finds them as before.</li>
+<li><strong>The release runs as a background job you can watch:</strong> its progress is
+  on the Jobs button and in the migration window ("Releasing the
+  originals", how many are set aside of how many). It pauses, waits for a
+  drive that's away and carries on after a restart, like the copy.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Files moved into the Lunelis folder on a NAS (Trash, Duplicates) are no
+  longer left hidden.</li>
+</ul>
+      <h3>Files</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.58.1/Lunelis-v0.58.1-setup.exe">Lunelis-v0.58.1-setup.exe</a></td><td>The Windows installer. Recommended.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.58.1/Lunelis-v0.58.1-setup.exe.sha256">Lunelis-v0.58.1-setup.exe.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.58.1/Lunelis-v0.58.1-windows.zip">Lunelis-v0.58.1-windows.zip</a></td><td>Windows build as a zip.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.58.1/Lunelis-v0.58.1-windows.zip.sha256">Lunelis-v0.58.1-windows.zip.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+</tbody></table></div>
+    </article>
+
+    <article class="rel" id="v0.57.1">
+      <header>
+        <h2>Lunelis 0.57.1</h2>
+        
+        <span class="mute small">13 October 2026</span>
+      </header>
+      <h3>Added</h3>
+<ul>
+<li><strong>A recognition panel beside the photo.</strong> With the face boxes on (the
+  Faces button, F), a panel to the left of the photo lists the people, the
+  pets and animals and the scene suggestions found in it. A suggested name
+  or scene is answered yes or no right there; an unnamed face gets a name;
+  a face or an animal Lunelis missed is added by hand; and "Look for faces
+  again" runs detection on the photo once more. Pointing at a row
+  highlights that face on the photo.</li>
+<li><strong>A better "Who is this?"</strong> The dialog shows the face, narrows the list
+  of people as you type (with their pictures, the suggested person first),
+  and offers Stranger, It's an animal and Not a face as buttons.</li>
+</ul>
+<h3>Fixed</h3>
+<p>Every keyboard shortcut was pressed for real in the screen where it is
+documented, and these did nothing or the wrong thing:</p>
+<ul>
+<li><strong>S on the Edit page</strong> opened the stack in the hidden Library.</li>
+<li><strong>Ctrl+[ and Ctrl+]</strong> said the photo was turned but didn't turn it on the
+  Edit page, nor in the photo view with the Edit panel open; the Edit
+  page's two rotate buttons did nothing.</li>
+<li><strong>Ctrl+Z in culling</strong>, opened over a photo with an edit in progress,
+  undid the hidden edit instead of the rating.</li>
+<li><strong>Left, Right and Space stopped changing photo</strong> after a click on a
+  button or in the side panel.</li>
+<li><strong>Esc, Up, Down and Enter typed in the tag box or a number box</strong> closed
+  the photo, changed photo or ended cropping.</li>
+<li><strong>+ and - on the Map, and the arrow keys in the Library,</strong> did nothing
+  after arriving by a click in the sidebar.</li>
+<li>The shortcut sheet now lists <strong>Backspace</strong> (out of an album) and <strong>S</strong>
+  in the photo view.</li>
+</ul>
+      <h3>Files</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.57.1/Lunelis-v0.57.1-setup.exe">Lunelis-v0.57.1-setup.exe</a></td><td>The Windows installer. Recommended.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.57.1/Lunelis-v0.57.1-setup.exe.sha256">Lunelis-v0.57.1-setup.exe.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.57.1/Lunelis-v0.57.1-windows.zip">Lunelis-v0.57.1-windows.zip</a></td><td>Windows build as a zip.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.57.1/Lunelis-v0.57.1-windows.zip.sha256">Lunelis-v0.57.1-windows.zip.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+</tbody></table></div>
+    </article>
+
+    <article class="rel" id="v0.56.2">
+      <header>
+        <h2>Lunelis 0.56.2</h2>
+        
+        <span class="mute small">11 October 2026</span>
+      </header>
+      <h3>Changed</h3>
+<ul>
+<li><strong>The Jobs panel colours each job's state:</strong> blue for running, amber for
+  queued or waiting, green for done, red for failed, grey for paused or
+  cancelled. The word stays beside the dot, so colour is never the only
+  signal, and each colour is checked for contrast in both themes.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>S did nothing on a burst reached with the arrow keys in the photo
+  view.</strong> It opened the stack in the Library behind the photo, but the
+  filmstrip kept showing one tile. The frames now appear in the filmstrip,
+  and the status line says how many there are.</li>
+</ul>
+      <h3>Files</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.2/Lunelis-v0.56.2-setup.exe">Lunelis-v0.56.2-setup.exe</a></td><td>The Windows installer. Recommended.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.2/Lunelis-v0.56.2-setup.exe.sha256">Lunelis-v0.56.2-setup.exe.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.2/Lunelis-v0.56.2-windows.zip">Lunelis-v0.56.2-windows.zip</a></td><td>Windows build as a zip.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.2/Lunelis-v0.56.2-windows.zip.sha256">Lunelis-v0.56.2-windows.zip.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+</tbody></table></div>
+    </article>
+
+    <article class="rel" id="v0.56.1">
+      <header>
+        <h2>Lunelis 0.56.1</h2>
+        
+        <span class="mute small">11 October 2026</span>
+      </header>
+      <h3>Fixed</h3>
+<ul>
+<li><strong>Release was blocked by source photos the catalog already has
+  elsewhere.</strong> A file that a library update had recognised as a photo in
+  another source was never part of the plan, and the report listed it as
+  needing attention. It now counts as "left in place - an identical copy is
+  already in your library", after being compared byte for byte with that
+  copy.</li>
+</ul>
+      <h3>Files</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.1/Lunelis-v0.56.1-setup.exe">Lunelis-v0.56.1-setup.exe</a></td><td>The Windows installer. Recommended.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.1/Lunelis-v0.56.1-setup.exe.sha256">Lunelis-v0.56.1-setup.exe.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.1/Lunelis-v0.56.1-windows.zip">Lunelis-v0.56.1-windows.zip</a></td><td>Windows build as a zip.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.1/Lunelis-v0.56.1-windows.zip.sha256">Lunelis-v0.56.1-windows.zip.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+</tbody></table></div>
+    </article>
+
+    <article class="rel" id="v0.56.0">
+      <header>
+        <h2>Lunelis 0.56.0</h2>
+        
+        <span class="mute small">11 October 2026</span>
+      </header>
+      <h3>Changed</h3>
+<ul>
+<li><strong>A migration to a network share copies four files at once.</strong> One file
+  at a time left a fast link and the NAS mostly idle. Every copy is still
+  read back and compared with its original before it counts, and catalog
+  entries are still repointed one by one, in order. A file whose place in
+  the target is already taken, or wanted by another file, is handled one at
+  a time as before. Local drives still copy one file at a time.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>After Start over, the emptied target stayed listed as a source</strong>, so
+  planning into the same place again was refused ("the target overlaps the
+  source") until it was removed by hand in Settings.</li>
+</ul>
+      <h3>Files</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.0/Lunelis-v0.56.0-setup.exe">Lunelis-v0.56.0-setup.exe</a></td><td>The Windows installer. Recommended.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.0/Lunelis-v0.56.0-setup.exe.sha256">Lunelis-v0.56.0-setup.exe.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.0/Lunelis-v0.56.0-windows.zip">Lunelis-v0.56.0-windows.zip</a></td><td>Windows build as a zip.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.56.0/Lunelis-v0.56.0-windows.zip.sha256">Lunelis-v0.56.0-windows.zip.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+</tbody></table></div>
+    </article>
+
+    <article class="rel" id="v0.55.2">
+      <header>
+        <h2>Lunelis 0.55.2</h2>
+        
+        <span class="mute small">11 October 2026</span>
+      </header>
+      <h3>Fixed</h3>
+<ul>
+<li><strong>Start over couldn't be reached for a migration cancelled from the Jobs
+  button.</strong> The wizard opened on step 1 as if nothing had happened, while
+  the catalog still pointed at the copies. It now opens on that migration's
+  Run step, which says what state it is in and offers Start over.</li>
+</ul>
+      <h3>Files</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.55.2/Lunelis-v0.55.2-setup.exe">Lunelis-v0.55.2-setup.exe</a></td><td>The Windows installer. Recommended.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.55.2/Lunelis-v0.55.2-setup.exe.sha256">Lunelis-v0.55.2-setup.exe.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.55.2/Lunelis-v0.55.2-windows.zip">Lunelis-v0.55.2-windows.zip</a></td><td>Windows build as a zip.</td></tr>
+<tr><td><a href="https://github.com/AxialForge/Lunelis/releases/download/v0.55.2/Lunelis-v0.55.2-windows.zip.sha256">Lunelis-v0.55.2-windows.zip.sha256</a></td><td>Checksums, to confirm your download wasn't changed.</td></tr>
+</tbody></table></div>
+    </article>
+
+    <article class="rel" id="older">
+      <header><h2>Earlier versions</h2><span class="mute small">53 more, with notes and files on GitHub</span></header>
+      <ul class="cols">
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.55.1"><strong>v0.55.1</strong></a> · 11 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.55.0"><strong>v0.55.0</strong></a> · 11 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.54.0"><strong>v0.54.0</strong></a> · 10 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.53.0"><strong>v0.53.0</strong></a> · 10 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.52.2"><strong>v0.52.2</strong></a> · 10 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.52.0"><strong>v0.52.0</strong></a> · 10 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.51.0"><strong>v0.51.0</strong></a> · 9 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.50.0"><strong>v0.50.0</strong></a> · 9 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.49.0"><strong>v0.49.0</strong></a> · 9 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.48.0"><strong>v0.48.0</strong></a> · 9 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.47.0"><strong>v0.47.0</strong></a> · 8 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.46.0"><strong>v0.46.0</strong></a> · 8 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.45.0"><strong>v0.45.0</strong></a> · 8 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.44.1"><strong>v0.44.1</strong></a> · 8 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.44.0"><strong>v0.44.0</strong></a> · 8 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.43.0"><strong>v0.43.0</strong></a> · 8 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.42.0"><strong>v0.42.0</strong></a> · 8 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.41.0"><strong>v0.41.0</strong></a> · 7 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.40.0"><strong>v0.40.0</strong></a> · 7 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.39.0"><strong>v0.39.0</strong></a> · 7 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.38.1"><strong>v0.38.1</strong></a> · 7 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.38.0"><strong>v0.38.0</strong></a> · 7 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.37.7"><strong>v0.37.7</strong></a> · 6 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.37.6"><strong>v0.37.6</strong></a> · 6 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.37.5"><strong>v0.37.5</strong></a> · 6 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.37.4"><strong>v0.37.4</strong></a> · 6 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.37.3"><strong>v0.37.3</strong></a> · 6 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.37.2"><strong>v0.37.2</strong></a> · 6 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.37.1"><strong>v0.37.1</strong></a> · 6 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.37.0"><strong>v0.37.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.36.0"><strong>v0.36.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.35.0"><strong>v0.35.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.34.1"><strong>v0.34.1</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.33.1"><strong>v0.33.1</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.33.0"><strong>v0.33.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.32.0"><strong>v0.32.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.31.0"><strong>v0.31.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.30.0"><strong>v0.30.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.29.0"><strong>v0.29.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.28.0"><strong>v0.28.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.27.0"><strong>v0.27.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.26.0"><strong>v0.26.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.25.0"><strong>v0.25.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.24.0"><strong>v0.24.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.23.0"><strong>v0.23.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.22.0"><strong>v0.22.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.21.0"><strong>v0.21.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.20.0"><strong>v0.20.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.19.0"><strong>v0.19.0</strong></a> · 5 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.18.0"><strong>v0.18.0</strong></a> · 4 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.17.0"><strong>v0.17.0</strong></a> · 4 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.16.2"><strong>v0.16.2</strong></a> · 4 Oct 2026</li>
+<li><a href="https://github.com/AxialForge/Lunelis/releases/tag/v0.16.1"><strong>v0.16.1</strong></a> · 3 Oct 2026</li>
+      </ul>
+    </article>
+
+    <section>
+      <h2 style="margin-top:1.4em">Updating</h2>
+      <p>Lunelis updates itself from <strong>Settings → Updates</strong>, so you never run the installer again. Each update is checked against its published SHA-256 before it's installed.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="in">
+    <span>Lunelis · MIT licence · © 2026 AxialForge</span>
+    <a href="./">Home</a>
+    <a href="https://github.com/AxialForge/Lunelis">Source code</a>
+    <a href="https://github.com/AxialForge/Lunelis/blob/main/docs/wiki/Home.md">User guide (wiki)</a>
+    <a href="https://github.com/AxialForge/Lunelis/blob/main/CHANGELOG.md">Changelog</a>
+    <a href="https://github.com/AxialForge/Lunelis/issues">Report a problem</a>
+    <span class="r">This site uses no cookies, trackers or outside fonts.</span>
+  </div>
+</footer>
+</body>
+</html>

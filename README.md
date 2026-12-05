@@ -1,19 +1,14 @@
 # Lunelis
 
-[![Latest release](https://img.shields.io/github/v/release/AxialForge/Lunelis)](https://github.com/AxialForge/Lunelis/releases/latest)
-[![Tests](https://github.com/AxialForge/Lunelis/actions/workflows/python-release.yml/badge.svg)](https://github.com/AxialForge/Lunelis/actions/workflows/python-release.yml)
-![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+<img src="docs/images/icon.png" width="96" align="right" alt="Lunelis icon">
 
-A photo library for Windows that runs entirely on your own PC. Lunelis
-catalogues the photos and videos you already have - on local drives, USB drives
-and network storage - without moving, renaming or changing them, and gives you
-what you need to look after a large collection for the long term.
+Lunelis is **a photo library for Windows that runs entirely on your own PC**. It catalogues the photos and videos you already have, on local drives, USB drives and network storage, without moving, renaming or changing them, and gives you what you need to look after a large collection for the long term.
 
-No accounts, no cloud, no subscriptions. Originals are never touched, and
-nothing is deleted behind your back.
+**[Website](https://axialforge.github.io/Lunelis/)** · **[Download the latest version](https://github.com/AxialForge/Lunelis/releases/latest)** · [Releases](https://github.com/AxialForge/Lunelis/releases) · [User manual](docs/wiki/Home.md)
 
 ![The library grid](docs/images/library.png)
+
+No accounts, no cloud, no subscriptions. Originals are never touched, and nothing is deleted behind your back.
 
 ## Install
 

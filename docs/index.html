@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lunelis: a local-first photo library for Windows</title>
+<meta name="description" content="Lunelis is a free, open-source photo library for Windows that catalogs, culls, edits, de-duplicates and consolidates a large collection on your own PC. No cloud, no account, originals never touched.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="assets/site.css?v=0.58.1">
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="./"><img src="images/icon.png" alt="">Lunelis</a>
+    <nav aria-label="Site">
+      <a href="#features">Features</a>
+      <a href="#how" class="opt">How it works</a>
+      <a href="#install">Install</a>
+      <a href="releases.html">Releases</a>
+      <a href="https://github.com/AxialForge/Lunelis">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="in">
+    <div>
+      <img class="appicon" src="images/icon.png" alt="Lunelis app icon">
+      <h1>Your whole photo library, on your own PC.</h1>
+      <p class="lede">Lunelis catalogs the photos and videos you already have, on local drives, USB drives and network storage, without moving, renaming or changing them. Then it gives you what you need to look after a large collection for the long term.</p>
+      <div class="cta">
+        <a class="btn pri" href="https://github.com/AxialForge/Lunelis/releases/latest">Download Lunelis 0.58.1</a>
+        <a class="btn ghost" href="#install">How to install</a>
+      </div>
+      <p class="meta">Free and open source (MIT) · Windows 10 or 11, 64-bit · No account, no cloud · <a href="releases.html" style="color:#fff">All versions</a></p>
+    </div>
+    <img class="shot" src="images/library.png" alt="The Lunelis library: a sidebar of pages and a grid of photos with ratings, flags and file types">
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="in">
+    <span class="tag">Features</span>
+    <h2>What Lunelis does</h2>
+    <p class="lede">No accounts, no cloud, no subscriptions. Originals are never touched, and nothing is deleted behind your back.</p>
+    <div class="feature">
+  <div class="text">
+    <h3>Edit without touching the original</h3>
+    <p>Light, colour, tone curve, crop, lens corrections, noise reduction, masks (including AI subject and sky), retouch, virtual copies and your own looks. Every edit is a set of instructions saved beside the photo, never written into it.</p><p>Export with colour management and presets when you need a file.</p>
+  </div>
+  <img class="shot" src="images/edit.png" alt="The Edit view in the dark theme, with filters, masks and a tone curve" loading="lazy">
+</div>
+<div class="feature flip">
+  <div class="text">
+    <h3>Find every copy, prove it, then tidy up</h3>
+    <p>Exact and near-duplicates are found across all your drives. Every copy is verified byte for byte before it can be set aside, keeper rules choose which one stays, and set-aside files go to a quarantine folder, not the bin.</p><p>Damaged files are flagged too, with the best surviving copy shown.</p>
+  </div>
+  <img class="shot" src="images/duplicates.png" alt="The Duplicates page with groups of verified copies and a keeper chosen for each" loading="lazy">
+</div>
+<div class="feature">
+  <div class="text">
+    <h3>One tidy library from many drives</h3>
+    <p>A nine-step wizard brings a scattered library (drives, NAS pools, Google Takeout) onto one drive as <code>Year\Day\Photos / Videos / Timelapse</code>.</p><ul><li>A dry run first, so you see every move.</li><li>Every copy read back and compared.</li><li>Originals kept until you release them.</li><li>Resumes after a power cut, waits for a sleeping NAS or a full disk.</li></ul>
+  </div>
+  <img class="shot" src="images/migrate.png" alt="The Migrate wizard previewing how files will be laid out on the new drive" loading="lazy">
+</div>
+<div class="grid g3">
+<div class="card"><h3>Every camera</h3><p>JPEG, HEIC, PNG, WebP and RAW from Sony, Canon (CR2 and CR3), Nikon, Fujifilm, Olympus, Panasonic, Pentax, Samsung and DNG, plus MP4 and MOV. RAW+JPEG pairs show as one photo.</p></div>
+<div class="card"><h3>Browse and find</h3><p>A fast grid with a timeline, filters, full-text search, smart albums, a map, On this day, and Ask your library ("sunset on a beach, 2024").</p></div>
+<div class="card"><h3>Rate, cull, organise</h3><p>Stars, labels, flags, full-screen culling with compare, albums, events and nested tags, all written to standard XMP sidecars.</p></div>
+<div class="card"><h3>Create</h3><p>13 tools: animations, collages, contact sheets, timelapses, slideshow videos, prints, focus stacks, star trails, panoramas, HDR and more. Always new files.</p></div>
+<div class="card"><h3>Bring photos in</h3><p>Card, phone and USB imports verified twice, with Autopilot for burst covers, scene tags and a draft album. Google Takeout read with its albums and dates.</p></div>
+<div class="card"><h3>People</h3><p>Faces found and grouped on your PC, named once, merged when one person was split in two.</p></div>
+<div class="card"><h3>Videos</h3><p>Playback with trim to a new file; Sony S-Log3 clips shown with a built-in look or your own LUTs.</p></div>
+<div class="card"><h3>Keep safe</h3><p>Catalog backups, verified photo backups, quarantine instead of deletion, rolling integrity checks and a sensor dust map per camera.</p></div>
+<div class="card"><h3>Share at home</h3><p>A family gallery: an album on phones and TVs on your home network, never the internet.</p></div>
+</div>
+
+  </div>
+</section>
+
+<section class="band alt" id="how">
+  <div class="in">
+    <span class="tag">How it works</span>
+    <h2>What happens behind the scenes</h2>
+    <p class="lede">Lunelis is an index of your photos, not a container for them. Here is what that means.</p>
+    <div class="grid g2">
+<div class="card"><h3>Your photos stay where they are</h3><p>Lunelis reads your folders and never moves, renames or rewrites a file unless you ask it to. Imported files keep their names.</p></div>
+<div class="card"><h3>One catalog, in its own folder</h3><p>A SQLite catalog, thumbnails, backups and sidecars live in <code>%LOCALAPPDATA%\Lunelis</code> (or a folder you choose), never inside your photo folders or the program folder.</p></div>
+<div class="card"><h3>Portable ratings</h3><p>Stars, labels and tags go into standard XMP sidecars, so darktable and other editors can read them. Edits are stored as instructions, never baked in.</p></div>
+<div class="card"><h3>Nothing is hard-deleted</h3><p>Jobs move removals to a <code>_Lunelis Quarantine</code> folder on the same drive. A move deletes its source only after the copy is hash-verified.</p></div>
+<div class="card"><h3>AI on your PC</h3><p>Scene tags, faces, subject and sky masks run on your own processor with pinned models. Model downloads are optional and only happen after you confirm.</p></div>
+<div class="card"><h3>What goes online</h3><p>Only three things: the update check against GitHub (on by default, off in Settings), optional model downloads, and OpenStreetMap map tiles if you turn the map on.</p></div>
+</div>
+
+  </div>
+</section>
+
+<section class="band" id="screens">
+  <div class="in">
+    <span class="tag">Screens</span>
+    <h2>A look around</h2>
+    <div class="gallery">
+<figure><a href="images/create.png"><img src="images/create.png" alt="The Create page with its 13 tools" loading="lazy"></a><figcaption>Create: 13 tools that make new files and never touch the originals.</figcaption></figure>
+<figure><a href="images/library-dark.png"><img src="images/library-dark.png" alt="The library in the Midnight theme" loading="lazy"></a><figcaption>Midnight, one of three themes (Graphite, Midnight, High contrast).</figcaption></figure>
+<figure><a href="images/edit.png"><img src="images/edit.png" alt="The Edit view" loading="lazy"></a><figcaption>Edit: non-destructive, with filters, masks and a tone curve.</figcaption></figure>
+</div>
+<p class="small mute">Screenshots show a made-up demo library, not real photos.</p>
+  </div>
+</section>
+
+<section class="band alt" id="install">
+  <div class="in">
+    <span class="tag">Install</span>
+    <h2>Install Lunelis</h2>
+    <div class="note" role="note">
+<strong>Not code-signed.</strong>
+<p>Lunelis doesn't use a paid code-signing certificate, so Windows SmartScreen asks once per version: click <strong>More info</strong>, then <strong>Run anyway</strong>. Every release is built, tested and self-tested by GitHub Actions from the public <a href="https://github.com/AxialForge/Lunelis">source code</a>, with a SHA-256 checksum beside each file.</p>
+</div>
+<div class="grid g2">
+<div>
+<h3>Installer (recommended)</h3>
+<ol class="steps">
+  <li>Download <code>Lunelis-vX.Y.Z-setup.exe</code> from the <a href="https://github.com/AxialForge/Lunelis/releases/latest">latest release</a>.</li>
+  <li>Run it. It installs for your Windows account only, with no administrator rights, into <code>%LOCALAPPDATA%\Programs\Lunelis</code>, and adds Lunelis to the Start menu and Settings → Apps.</li>
+  <li>Answer a few setup questions: your photo folders, where the catalog lives, the tray and start-with-Windows, and optional AI models.</li>
+  <li>From then on Lunelis keeps itself up to date from <strong>Settings → Updates</strong>.</li>
+</ol>
+</div>
+<div>
+<h3>No installer</h3>
+<ol class="steps">
+  <li>Download <code>Lunelis-vX.Y.Z-windows.zip</code> instead.</li>
+  <li>Unzip it into a folder of its own and run <code>Lunelis.exe</code>.</li>
+  <li>A Welcome window asks the same questions.</li>
+</ol>
+<p>Full walkthrough: <a href="https://github.com/AxialForge/Lunelis/blob/main/docs/wiki/Getting-Started.md">Getting started</a>.</p>
+<h3>Run from source</h3>
+<p>Needs Python 3.13.</p>
+<pre><code>py -3.13 -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt -e .
+python -m pytest
+python -m lunelis</code></pre>
+<p class="small mute">Building, repository layout and extension points: <a href="https://github.com/AxialForge/Lunelis/blob/main/docs/wiki/For-Developers.md">For developers</a>.</p>
+</div>
+</div>
+
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="in">
+    <span class="tag">Questions</span>
+    <h2>Questions</h2>
+    <details><summary>Is Lunelis free?</summary><p>Yes. It's free and open source under the MIT licence. There's no paid version, account or advert.</p></details>
+<details><summary>Will it change or move my photos?</summary><p>Not unless you ask. It only reads your folders. Edits, ratings and tags are kept in the catalog and XMP sidecars, and anything you set aside goes to quarantine first.</p></details>
+<details><summary>Can my library be on a NAS?</summary><p>Yes, your photos can be on network storage, and Lunelis waits for a sleeping NAS instead of failing. The catalog itself must be on a local drive, because SQLite can't run safely over a network share.</p></details>
+<details><summary>Does it work with darktable?</summary><p>Yes. Ratings and labels go into the same XMP sidecars darktable uses, and there's a darktable Lua script that keeps ratings in step both ways.</p></details>
+<details><summary>Where is the documentation?</summary><p>In the <a href="https://github.com/AxialForge/Lunelis/blob/main/docs/wiki/Home.md">wiki</a>, one page per part of the app. Moving a library onto one drive is covered in <a href="https://github.com/AxialForge/Lunelis/blob/main/docs/wiki/Migration.md">Migrate and consolidate</a>.</p></details>
+<details><summary>Where do I report a problem?</summary><p>Open an issue on <a href="https://github.com/AxialForge/Lunelis/issues">GitHub</a>.</p></details>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="in">
+    <span>Lunelis · MIT licence · © 2026 AxialForge</span>
+    <a href="releases.html">Releases</a>
+    <a href="https://github.com/AxialForge/Lunelis">Source code</a>
+    <a href="https://github.com/AxialForge/Lunelis/blob/main/docs/wiki/Home.md">User guide (wiki)</a>
+    <a href="https://github.com/AxialForge/Lunelis/blob/main/CHANGELOG.md">Changelog</a>
+    <a href="https://github.com/AxialForge/Lunelis/issues">Report a problem</a>
+    <span class="r">This site uses no cookies, trackers or outside fonts.</span>
+  </div>
+</footer>
+</body>
+</html>
